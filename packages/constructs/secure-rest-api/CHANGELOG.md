@@ -1,5 +1,11 @@
 # @aligent/cdk-secure-rest-api
 
+## 2.0.1
+
+### Patch Changes
+
+- [#1777](https://github.com/aligent/cdk-constructs/pull/1777) [`b15c290`](https://github.com/aligent/cdk-constructs/commit/b15c29067d950cdb1febed96ab9b58f35808f1e6) Thanks [@toddhainsworth](https://github.com/toddhainsworth)! - Set default memory (256 MB), timeout (5s) and active X-Ray tracing on the default token authorizer Lambda so it passes `MicroserviceChecks`. Consumers can drop any local workaround.
+
 ## 2.0.0
 
 ### Major Changes
