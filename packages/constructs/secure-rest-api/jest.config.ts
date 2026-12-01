@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "secure-rest-api",
   preset: "../../../jest.preset.js",

@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "geoip-redirect",
   preset: "../../../jest.preset.js",

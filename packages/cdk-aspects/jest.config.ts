@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "microservice-checks",
   preset: "../../jest.preset.js",

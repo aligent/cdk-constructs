@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "feature-env-handlers",
   preset: "../../../jest.preset.js",

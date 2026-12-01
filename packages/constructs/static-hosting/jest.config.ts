@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "static-hosting",
   preset: "../../../jest.preset.js",

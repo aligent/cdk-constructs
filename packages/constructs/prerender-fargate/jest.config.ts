@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "prerender-fargate",
   preset: "../../../jest.preset.js",

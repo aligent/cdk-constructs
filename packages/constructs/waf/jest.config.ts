@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "waf",
   preset: "../../../jest.preset.js",

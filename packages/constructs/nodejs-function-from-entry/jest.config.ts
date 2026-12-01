@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "nodejs-function-from-entry",
   preset: "../../../jest.preset.js",

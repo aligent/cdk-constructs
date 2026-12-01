@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "header-change-detection",
   preset: "../../../jest.preset.js",

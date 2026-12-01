@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "prerender-proxy",
   preset: "../../../jest.preset.js",

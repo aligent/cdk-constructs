@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "cloudfront-security-headers",
   preset: "../../../jest.preset.js",

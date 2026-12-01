@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "graphql-mesh-server",
   preset: "../../../jest.preset.js",

@@ -1,4 +1,3 @@
-/* eslint-disable */
 module.exports = {
   displayName: "step-function-from-file",
   preset: "../../../jest.preset.js",
