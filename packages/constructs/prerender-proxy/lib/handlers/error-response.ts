@@ -53,7 +53,13 @@ export const handler = (
 
         return response;
       })
-      .catch(_err => {
+      .catch(err => {
+        // Navigation-canceled requests (e.g. CloudFront cancels) now reject
+        // with ECONNABORTED in axios 1.20.0+ instead of resolving with status 0.
+        // Both cases fall back to returning the original CloudFront response.
+        if (err?.code === "ECONNABORTED" || err?.code === "ERR_CANCELED") {
+          return response;
+        }
         return response;
       });
   }
