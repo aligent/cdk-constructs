@@ -1,5 +1,5 @@
 /* eslint-disable */
-export default {
+module.exports = {
   displayName: "prerender-fargate",
   preset: "../../../jest.preset.js",
   testEnvironment: "node",

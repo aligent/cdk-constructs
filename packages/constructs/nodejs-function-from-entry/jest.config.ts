@@ -1,5 +1,5 @@
 /* eslint-disable */
-export default {
+module.exports = {
   displayName: "nodejs-function-from-entry",
   preset: "../../../jest.preset.js",
   testEnvironment: "node",
@@ -7,6 +7,5 @@ export default {
     "^.+\\.[tj]s$": ["ts-jest", { tsconfig: "<rootDir>/tsconfig.spec.json" }],
   },
   moduleFileExtensions: ["ts", "js", "html"],
-  coverageDirectory:
-    "../../../coverage/packages/nodejs-function-from-entry",
+  coverageDirectory: "../../../coverage/packages/nodejs-function-from-entry",
 };

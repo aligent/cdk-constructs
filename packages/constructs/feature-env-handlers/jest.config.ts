@@ -1,5 +1,5 @@
 /* eslint-disable */
-export default {
+module.exports = {
   displayName: "feature-env-handlers",
   preset: "../../../jest.preset.js",
   testEnvironment: "node",
