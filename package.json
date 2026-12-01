@@ -62,9 +62,6 @@
   },
   "packageManager": "yarn@4.5.1",
   "resolutions": {
-    "form-data": "4.0.4",
-    "@smithy/config-resolver": "4.4.0",
-    "fast-xml-parser": "5.3.4",
     "constructs": "^10.5.0",
     "fs-extra@npm:^7.0.1": "11.3.6",
     "fs-extra@npm:^8.1.0": "11.3.6"
