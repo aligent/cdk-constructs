@@ -1,7 +1,7 @@
-import { getJestProjects } from "@nx/jest";
+const { getJestProjectsAsync } = require("@nx/jest");
 
-export default {
-  projects: getJestProjects(),
+module.exports = async () => ({
+  projects: await getJestProjectsAsync(),
   modulePathIgnorePatterns: ["__data__"],
   coverageThreshold: {
     global: {
@@ -11,4 +11,4 @@ export default {
       statements: 80,
     },
   },
-};
+});

@@ -3,6 +3,7 @@
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "packages/constructs/static-hosting/lib",
   "projectType": "application",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "nx:run-commands",
@@ -11,26 +12,22 @@
         "cwd": "packages/constructs/static-hosting"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/static-hosting"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/static-hosting/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/static-hosting"
-      },
-      "dependsOn": ["build"]
+      }
     }
-  },
-  "tags": []
+  }
 }

@@ -96,7 +96,7 @@ Each package exports CDK Constructs that extend `Construct`, accept a typed prop
 
 ### Cross-package rules
 - `aws-cdk-lib` and `constructs` are **peer** dependencies in every package — do not add them as regular `dependencies`.
-- ESLint enforces Nx module boundaries; the only cross-package import explicitly allowed is `@aligent/cdk-esbuild` (see `.eslintrc.json`). New cross-package coupling needs an explicit allowlist entry.
+- ESLint enforces Nx module boundaries; the only cross-package import explicitly allowed is `@aligent/cdk-esbuild` (see `eslint.config.mjs`). New cross-package coupling needs an explicit allowlist entry.
 - `constructs` is pinned via a workspace-level `resolutions` entry in the root `package.json`.
 
 ## Testing

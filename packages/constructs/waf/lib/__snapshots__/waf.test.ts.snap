@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`WebApplicationFirewall Legacy rate limit back-compat keeps the FORWARDED_IP rate limit template unchanged 1`] = `
 {

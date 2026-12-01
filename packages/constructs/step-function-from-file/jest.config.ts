@@ -1,5 +1,4 @@
-/* eslint-disable */
-export default {
+module.exports = {
   displayName: "step-function-from-file",
   preset: "../../../jest.preset.js",
   testEnvironment: "node",

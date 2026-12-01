@@ -3,6 +3,7 @@
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "packages/constructs/shared-vpc/lib",
   "projectType": "application",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "nx:run-commands",
@@ -11,26 +12,22 @@
         "cwd": "packages/constructs/shared-vpc"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/basic-auth"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/shared-vpc/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/shared-vpc"
-      },
-      "dependsOn": ["build"]
+      }
     }
-  },
-  "tags": []
+  }
 }

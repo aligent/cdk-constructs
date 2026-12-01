@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`StepFunctionFromFile creates a state machine from a file: Rerun tests with the -u flag to update snapshots if changes are expected 1`] = `
 {

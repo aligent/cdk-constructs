@@ -3,6 +3,7 @@
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "packages/constructs/nodejs-function-from-entry/lib",
   "projectType": "application",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "nx:run-commands",
@@ -11,26 +12,22 @@
         "cwd": "packages/constructs/nodejs-function-from-entry"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/nodejs-function-from-entry"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/nodejs-function-from-entry/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/nodejs-function-from-entry"
-      },
-      "dependsOn": ["build"]
+      }
     }
-  },
-  "tags": []
+  }
 }

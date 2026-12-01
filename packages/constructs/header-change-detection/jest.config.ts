@@ -1,5 +1,4 @@
-/* eslint-disable */
-export default {
+module.exports = {
   displayName: "header-change-detection",
   preset: "../../../jest.preset.js",
   testEnvironment: "node",
