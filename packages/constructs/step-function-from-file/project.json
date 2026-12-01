@@ -12,25 +12,22 @@
         "cwd": "packages/constructs/step-function-from-file"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/step-function-from-file"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/step-function-from-file/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/step-function-from-file"
-      },
-      "dependsOn": ["build"]
+      }
     }
   }
 }

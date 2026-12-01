@@ -12,25 +12,22 @@
         "cwd": "packages/constructs/prerender-fargate"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/prerender-fargate"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/prerender-fargate/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/prerender-fargate"
-      },
-      "dependsOn": ["build"]
+      }
     }
   }
 }

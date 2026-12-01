@@ -12,25 +12,22 @@
         "cwd": "packages/constructs/graphql-mesh-server"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "outputs": [
+        "{workspaceRoot}/coverage/{projectRoot}",
+        "{workspaceRoot}/coverage/packages/graphql-mesh-server"
+      ],
       "options": {
-        "jestConfig": "packages/constructs/graphql-mesh-server/jest.config.ts",
         "passWithNoTests": true
       }
     },
     "publish": {
       "executor": "nx:run-commands",
+      "dependsOn": ["build"],
       "options": {
         "command": "npm publish --access public",
         "cwd": "packages/constructs/graphql-mesh-server"
-      },
-      "dependsOn": ["build"]
+      }
     }
   }
 }

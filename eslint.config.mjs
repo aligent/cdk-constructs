@@ -85,5 +85,12 @@ export default [
       globals: globals.jest,
     },
   },
+  {
+    rules: {
+      // Newly enabled by the ESLint v10 recommended set (re-applied by the Nx
+      // presets above); was not enforced before the upgrade.
+      "no-useless-assignment": "off",
+    },
+  },
   prettierRecommended,
 ];

@@ -42,5 +42,8 @@
     "constructs": {
       "optional": false
     }
+  },
+  "nx": {
+    "includedScripts": []
   }
 }
